@@ -268,7 +268,7 @@
         "color": "rgb(0, 0, 0)",
         "background": "rgba(0, 0, 0, 0)",
         "width": 1440,
-        "height": 500
+        "height": 220
       },
       "heading": {
         "font": "Raleway, \"Open Sans\", Ariel, sans-serif",
@@ -570,7 +570,7 @@
         "color": "rgb(0, 0, 0)",
         "background": "rgba(0, 0, 0, 0)",
         "width": 390,
-        "height": 500
+        "height": 220
       },
       "heading": {
         "font": "Raleway, \"Open Sans\", Ariel, sans-serif",
