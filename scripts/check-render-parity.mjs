@@ -12,7 +12,12 @@ const sha = execFileSync("git", ["rev-parse", "--verify", `${base}^{commit}`], {
 }).trim();
 const normalize = (html) => {
   const $ = load(html.replace(/^(<!DOCTYPE html>)<!--[^>]+-->/i, "$1"));
-  $('script,link[href^="/_next/"]').remove();
+  // Ignore framework transport only; preserve authored scripts and JSON-LD.
+  $('script[src^="/_next/"],link[href^="/_next/"][rel="preload"][as="script"]').remove();
+  $("script:not([src]):not([type])").each((_, el) => {
+    if (/^(?:\(self\.__next_f=self\.__next_f\|\|\[\]\)\.push|self\.__next_f\.push)\(/.test($(el).text()))
+      $(el).remove();
+  });
   return $.html();
 };
 let count = 0;
@@ -27,6 +32,12 @@ for (const page of readSiteContent().pages) {
     normalize(current) === normalize(old),
     `${page.path}: rendered DOM differs`,
   );
+  const metadataPath = `src/content/pages${page.path}page.json`;
+  const priorMetadata = JSON.parse(execFileSync("git", ["show", `${sha}:${metadataPath}`]));
+  for (const key of ["sourceLinks", "sourceFile", "sourceTextHash", "sourceTextLength"])
+    delete priorMetadata[key];
+  assert.deepEqual(JSON.parse(readFileSync(metadataPath, "utf8")), priorMetadata,
+    `${page.path}: retained metadata differs`);
   count++;
 }
 console.log(
