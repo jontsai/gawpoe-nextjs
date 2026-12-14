@@ -23,6 +23,7 @@ export function FaithfulPage({
         );
       })}
       <link rel="stylesheet" href={page.cssPath} />
+      <link rel="stylesheet" href="/site-css/chrome.css" />
       <div
         className={page.bodyClass}
         dangerouslySetInnerHTML={{ __html: page.html }}

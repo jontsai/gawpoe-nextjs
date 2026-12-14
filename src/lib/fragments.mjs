@@ -1,23 +1,18 @@
-/** Resolve shared fragments at build time without adding layout-changing DOM wrappers. */
+import { load } from "cheerio";
+/** Shared presentation only. Navigation state derives from the URL, not captured IDs. */
 export function renderPageHtml(page, fragments) {
+  fragments = { ...fragments, ...page.generatedFragments };
   return page.html.replace(/<!--fragment:([a-z0-9-]+)-->/g, (_, name) => {
-    if (!(name in fragments))
-      throw new Error(`Missing shared fragment: ${name}`);
-    const binding = page.fragmentBindings?.[name] || {};
-    return fragments[name]
-      .replace(/\{\{current-class:(\d+)\}\}/g, (_, i) =>
-        binding.activeClasses?.includes(Number(i)) ? " current-menu-item" : "",
-      )
-      .replace(/\{\{current-anchor:(\d+)\}\}/g, (_, i) =>
-        binding.currentAnchors?.includes(Number(i))
-          ? ' aria-current="page"'
-          : "",
-      )
-      .replace(/\{\{layout:(\d+)\}\}/g, (_, i) => {
-        const value = binding.layoutIds?.[Number(i)];
-        if (value === undefined)
-          throw new Error(`Missing layout binding: ${name}/${i}`);
-        return String(value);
-      });
+    if (!Object.hasOwn(fragments, name))
+      throw Error(`Missing shared fragment: ${name}`);
+    if (!["header", "footer"].includes(name)) return fragments[name];
+    const $ = load(fragments[name], null, false);
+    $("a[href]").each((_, el) => {
+      if ($(el).attr("href") === page.path) {
+        $(el).attr("aria-current", "page");
+        $(el).closest("li").addClass("current-menu-item");
+      }
+    });
+    return $.html();
   });
 }

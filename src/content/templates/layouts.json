@@ -1,0 +1,166 @@
+{
+  "article": {
+    "cssPath": "/site-css/article.css",
+    "bodyClass": "single-post wp-custom-logo wp-embed-responsive"
+  },
+  "home": {
+    "cssPath": "/site-css/98865009012ebda6.css",
+    "bodyClass": "home page-template-default page page-id-4 wp-custom-logo wp-embed-responsive"
+  },
+  "about": {
+    "cssPath": "/site-css/7499b9189c3975ca.css",
+    "bodyClass": "page-template-default page page-id-50 wp-custom-logo wp-embed-responsive"
+  },
+  "antitrust": {
+    "cssPath": "/site-css/5b923699bb560056.css",
+    "bodyClass": "page-template-default page page-id-510 wp-custom-logo wp-embed-responsive"
+  },
+  "appeals": {
+    "cssPath": "/site-css/34454519e0a6255e.css",
+    "bodyClass": "page-template-default page page-id-517 wp-custom-logo wp-embed-responsive"
+  },
+  "attachment-1344": {
+    "cssPath": "/site-css/41eb6e2bb3f4d4c9.css",
+    "bodyClass": "attachment attachment-template-default single single-attachment postid-1344 attachmentid-1344 attachment-jpeg wp-custom-logo wp-embed-responsive"
+  },
+  "author-jgreenwalt": {
+    "cssPath": "/site-css/a64ecb90f0d7f26d.css",
+    "bodyClass": "archive author author-jgreenwalt author-1 wp-custom-logo wp-embed-responsive"
+  },
+  "author-jgreenwalt-page-2": {
+    "cssPath": "/site-css/b5446747f3519570.css",
+    "bodyClass": "archive paged author author-jgreenwalt author-1 wp-custom-logo wp-embed-responsive paged-2 author-paged-2"
+  },
+  "author-jgreenwalt-page-3": {
+    "cssPath": "/site-css/bdf1428ba14d32a1.css",
+    "bodyClass": "archive paged author author-jgreenwalt author-1 wp-custom-logo wp-embed-responsive paged-3 author-paged-3"
+  },
+  "author-jgreenwalt-page-4": {
+    "cssPath": "/site-css/a64ecb90f0d7f26d.css",
+    "bodyClass": "archive paged author author-jgreenwalt author-1 wp-custom-logo wp-embed-responsive paged-4 author-paged-4"
+  },
+  "author-jgreenwalt-page-5": {
+    "cssPath": "/site-css/a64ecb90f0d7f26d.css",
+    "bodyClass": "archive paged author author-jgreenwalt author-1 wp-custom-logo wp-embed-responsive paged-5 author-paged-5"
+  },
+  "author-jgreenwalt-page-6": {
+    "cssPath": "/site-css/39abd9ba3e9c83f7.css",
+    "bodyClass": "archive paged author author-jgreenwalt author-1 wp-custom-logo wp-embed-responsive paged-6 author-paged-6"
+  },
+  "author-jgreenwalt-page-7": {
+    "cssPath": "/site-css/192376fb8bd63887.css",
+    "bodyClass": "archive paged author author-jgreenwalt author-1 wp-custom-logo wp-embed-responsive paged-7 author-paged-7"
+  },
+  "author-nick": {
+    "cssPath": "/site-css/a64ecb90f0d7f26d.css",
+    "bodyClass": "archive author author-nick author-5 wp-custom-logo wp-embed-responsive"
+  },
+  "author-nick-page-2": {
+    "cssPath": "/site-css/a64ecb90f0d7f26d.css",
+    "bodyClass": "archive paged author author-nick author-5 wp-custom-logo wp-embed-responsive paged-2 author-paged-2"
+  },
+  "author-nick-page-3": {
+    "cssPath": "/site-css/a64ecb90f0d7f26d.css",
+    "bodyClass": "archive paged author author-nick author-5 wp-custom-logo wp-embed-responsive paged-3 author-paged-3"
+  },
+  "business-litigation": {
+    "cssPath": "/site-css/5b923699bb560056.css",
+    "bodyClass": "page-template-default page page-id-507 wp-custom-logo wp-embed-responsive"
+  },
+  "catastrophic-injury": {
+    "cssPath": "/site-css/d59bc3ecbd5a5aa3.css",
+    "bodyClass": "page-template-default page page-id-514 wp-custom-logo wp-embed-responsive"
+  },
+  "category-uncategorized": {
+    "cssPath": "/site-css/a64ecb90f0d7f26d.css",
+    "bodyClass": "archive category category-uncategorized category-1 wp-custom-logo wp-embed-responsive"
+  },
+  "category-uncategorized-page-2": {
+    "cssPath": "/site-css/a64ecb90f0d7f26d.css",
+    "bodyClass": "archive paged category category-uncategorized category-1 wp-custom-logo wp-embed-responsive paged-2 category-paged-2"
+  },
+  "category-uncategorized-page-3": {
+    "cssPath": "/site-css/a64ecb90f0d7f26d.css",
+    "bodyClass": "archive paged category category-uncategorized category-1 wp-custom-logo wp-embed-responsive paged-3 category-paged-3"
+  },
+  "category-uncategorized-page-4": {
+    "cssPath": "/site-css/a64ecb90f0d7f26d.css",
+    "bodyClass": "archive paged category category-uncategorized category-1 wp-custom-logo wp-embed-responsive paged-4 category-paged-4"
+  },
+  "category-uncategorized-page-5": {
+    "cssPath": "/site-css/b5446747f3519570.css",
+    "bodyClass": "archive paged category category-uncategorized category-1 wp-custom-logo wp-embed-responsive paged-5 category-paged-5"
+  },
+  "category-uncategorized-page-6": {
+    "cssPath": "/site-css/bdf1428ba14d32a1.css",
+    "bodyClass": "archive paged category category-uncategorized category-1 wp-custom-logo wp-embed-responsive paged-6 category-paged-6"
+  },
+  "category-uncategorized-page-7": {
+    "cssPath": "/site-css/a64ecb90f0d7f26d.css",
+    "bodyClass": "archive paged category category-uncategorized category-1 wp-custom-logo wp-embed-responsive paged-7 category-paged-7"
+  },
+  "category-uncategorized-page-8": {
+    "cssPath": "/site-css/a64ecb90f0d7f26d.css",
+    "bodyClass": "archive paged category category-uncategorized category-1 wp-custom-logo wp-embed-responsive paged-8 category-paged-8"
+  },
+  "category-uncategorized-page-9": {
+    "cssPath": "/site-css/b231f3b840ffb741.css",
+    "bodyClass": "archive paged category category-uncategorized category-1 wp-custom-logo wp-embed-responsive paged-9 category-paged-9"
+  },
+  "christopher-wimmer": {
+    "cssPath": "/site-css/097f13080b0cb43e.css",
+    "bodyClass": "page-template-default page page-id-1468 wp-custom-logo wp-embed-responsive"
+  },
+  "christopher-wimmer1": {
+    "cssPath": "/site-css/097f13080b0cb43e.css",
+    "bodyClass": "page-template-default page page-id-1468 wp-custom-logo wp-embed-responsive"
+  },
+  "contact-us": {
+    "cssPath": "/site-css/9135304f4fa76089.css",
+    "bodyClass": "page-template-default page page-id-103 wp-custom-logo wp-embed-responsive"
+  },
+  "flora-vigo": {
+    "cssPath": "/site-css/97a647d0f43439f9.css",
+    "bodyClass": "page-template-default page page-id-129 wp-custom-logo wp-embed-responsive"
+  },
+  "fractional-general-counsel": {
+    "cssPath": "/site-css/0c2632515fd2fda3.css",
+    "bodyClass": "page-template-default page page-id-1453 wp-custom-logo wp-embed-responsive"
+  },
+  "kristin-menon": {
+    "cssPath": "/site-css/a6a0e413852d1004.css",
+    "bodyClass": "page-template-default page page-id-1632 wp-custom-logo wp-embed-responsive"
+  },
+  "mark-poe": {
+    "cssPath": "/site-css/51a8433fcfd2c0ab.css",
+    "bodyClass": "page-template-default page page-id-124 wp-custom-logo wp-embed-responsive"
+  },
+  "paul-martin": {
+    "cssPath": "/site-css/129e37b94c193989.css",
+    "bodyClass": "page-template-default page page-id-1492 wp-custom-logo wp-embed-responsive"
+  },
+  "practice-areas": {
+    "cssPath": "/site-css/9282d971937ac43e.css",
+    "bodyClass": "page-template-default page page-id-98 wp-custom-logo wp-embed-responsive"
+  },
+  "press": {
+    "cssPath": "/site-css/3523ab00b618388a.css",
+    "bodyClass": "page-template-default page page-id-255 wp-custom-logo wp-embed-responsive"
+  },
+  "randolph-gaw": {
+    "cssPath": "/site-css/51a8433fcfd2c0ab.css",
+    "bodyClass": "page-template-default page page-id-118 wp-custom-logo wp-embed-responsive"
+  },
+  "team": {
+    "cssPath": "/site-css/15a8f2ed08d67cc1.css",
+    "bodyClass": "page-template-default page page-id-48 wp-custom-logo wp-embed-responsive"
+  },
+  "trial-work": {
+    "cssPath": "/site-css/0a13f354e4126f31.css",
+    "bodyClass": "page-template-default page page-id-440 wp-custom-logo wp-embed-responsive"
+  },
+  "victor-meng": {
+    "cssPath": "/site-css/129e37b94c193989.css",
+    "bodyClass": "page-template-default page page-id-127 wp-custom-logo wp-embed-responsive"
+  }
+}

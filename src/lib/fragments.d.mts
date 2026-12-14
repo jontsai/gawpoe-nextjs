@@ -1,12 +1,8 @@
-export type FragmentBinding = {
-  activeClasses?: number[];
-  currentAnchors?: number[];
-  layoutIds?: string[];
-};
 export function renderPageHtml(
   page: {
+    path: string;
     html: string;
-    fragmentBindings?: Record<string, FragmentBinding | undefined>;
+    generatedFragments?: Record<string, string>;
   },
   fragments: Record<string, string>,
 ): string;

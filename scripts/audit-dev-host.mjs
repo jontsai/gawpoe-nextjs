@@ -1,13 +1,29 @@
 import { readSiteContent } from "../src/lib/page-sources.mjs";
-import { readFile, writeFile } from "node:fs/promises";
+import { readFile, writeFile, readdir } from "node:fs/promises";
 import { createHash } from "node:crypto";
 import assert from "node:assert/strict";
 import { load } from "cheerio";
+import { renderPageHtml } from "../src/lib/fragments.mjs";
 import { primaryContract } from "./content-contract.mjs";
 import { locations } from "./check-sitemap-parity.mjs";
+import { sitemapInventory } from "../src/lib/sitemap-inventory.mjs";
 const base = process.env.BASE_URL || "https://gawpoe.dev.upinthe.xyz";
 const readJson = async (p) => JSON.parse(await readFile(p, "utf8"));
-const pages = readSiteContent().pages;
+const fragmentRoot = "src/content/fragments";
+const fragments = Object.fromEntries(
+  await Promise.all(
+    (await readdir(fragmentRoot))
+      .filter((f) => f.endsWith(".html"))
+      .map(async (f) => [
+        f.slice(0, -5),
+        await readFile(`${fragmentRoot}/${f}`, "utf8"),
+      ]),
+  ),
+);
+const pages = readSiteContent().pages.map((page) => ({
+  ...page,
+  ...primaryContract(load(renderPageHtml(page, fragments))),
+}));
 const assets = (await readJson("verification/media-audit.json")).assets;
 const redirects = await readJson("public/legacy-redirects.json");
 const feeds = (await readJson("public/feed-manifest.json")).feeds;
@@ -91,8 +107,8 @@ const tasks = [
     kind: "sitemap",
     path: "/sitemap.xml",
     check: async () => {
-      const expected = (await readJson("src/data/wp-sitemap.json")).routes
-        .map((r) => r.sourceUrl)
+      const expected = sitemapInventory()
+        .routes.map((r) => r.sourceUrl)
         .sort();
       const r = await get("/sitemap.xml");
       assert.equal(r.status, 200);
@@ -145,7 +161,7 @@ const report = {
   checks: rows,
 };
 await writeFile(
-  "verification/dev-host-audit.json",
+  process.env.AUDIT_REPORT || "verification/dev-host-audit.json",
   JSON.stringify(report, null, 2) + "\n",
 );
 console.log(JSON.stringify({ ...report, checks: undefined }, null, 2));
