@@ -7,7 +7,7 @@
     "https://www.gawpoe.com/wp-sitemap-taxonomies-category-1.xml",
     "https://www.gawpoe.com/wp-sitemap-users-1.xml"
   ],
-  "routeCount": 114,
+  "routeCount": 117,
   "routes": [
     {
       "path": "/",
@@ -244,6 +244,15 @@
       "title": "Convenience Stores Sue Pepsi And Frito Lay Alleging Price Discrimination"
     },
     {
+      "path": "/doe-v-fenix-international-oral-argument/",
+      "sourceUrl": "https://www.gawpoe.com/doe-v-fenix-international-oral-argument/",
+      "sitemap": "https://www.gawpoe.com/wp-sitemap-posts-post-1.xml",
+      "kind": "post",
+      "kindLabel": "Post",
+      "slug": "doe-v-fenix-international-oral-argument",
+      "title": "Oral arguments in OnlyFans Automatic Renewal Case"
+    },
+    {
       "path": "/dream-of-leaving-big-law-to-launch-a-litigation-boutique-these-two-lawyers-made-it-work/",
       "sourceUrl": "https://www.gawpoe.com/dream-of-leaving-big-law-to-launch-a-litigation-boutique-these-two-lawyers-made-it-work/",
       "sitemap": "https://www.gawpoe.com/wp-sitemap-posts-post-1.xml",
@@ -260,6 +269,15 @@
       "kindLabel": "News",
       "slug": "drugmaker-gilead-alleges-counterfeiting-ring-sold-its-hiv-drugs",
       "title": "Drugmaker Gilead Alleges Counterfeiting Ring Sold Its Hiv Drugs"
+    },
+    {
+      "path": "/eb5-investors-v-cmb-export-oral-argument/",
+      "sourceUrl": "https://www.gawpoe.com/eb5-investors-v-cmb-export-oral-argument/",
+      "sitemap": "https://www.gawpoe.com/wp-sitemap-posts-post-1.xml",
+      "kind": "post",
+      "kindLabel": "Post",
+      "slug": "eb5-investors-v-cmb-export-oral-argument",
+      "title": "Oral arguments in EB-5 Investor Fiduciary Duty Case"
     },
     {
       "path": "/emotional-abuse-in-college-sports/",
@@ -1025,6 +1043,15 @@
       "kindLabel": "News",
       "slug": "us-appeals-court-says-law-firms-size-doesnt-limit-legal-fees",
       "title": "Us Appeals Court Says Law Firms Size Doesnt Limit Legal Fees"
+    },
+    {
+      "path": "/us-wholesale-v-innovation-ventures-oral-argument/",
+      "sourceUrl": "https://www.gawpoe.com/us-wholesale-v-innovation-ventures-oral-argument/",
+      "sitemap": "https://www.gawpoe.com/wp-sitemap-posts-post-1.xml",
+      "kind": "post",
+      "kindLabel": "Post",
+      "slug": "us-wholesale-v-innovation-ventures-oral-argument",
+      "title": "Oral arguments in Robinson-Patman Antitrust Injury Case"
     },
     {
       "path": "/victor-meng/",

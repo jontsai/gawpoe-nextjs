@@ -8,7 +8,7 @@ import { readSiteContent } from "../src/lib/page-sources.mjs";
 
 test("every page has a separate HTML and metadata source; no jumbo duplicate", () => {
   const site = readSiteContent();
-  assert.equal(site.pages.length, 132);
+  assert.equal(site.pages.length, 135);
   assert.equal(new Set(site.pages.map(p => p.path)).size, site.pages.length);
   assert.ok(!existsSync("src/content/generated/live-site.json"));
   assert.ok(!("pages" in JSON.parse(readFileSync("src/content/site.json"))));
