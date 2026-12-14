@@ -21,11 +21,14 @@
     "compare:live": "node scripts/compare-live.mjs",
     "audit:pages": "node scripts/audit-pages.mjs",
     "audit:media": "node scripts/audit-media.mjs",
-    "audit:sitemaps": "node scripts/audit-sitemaps.mjs"
+    "audit:sitemaps": "node scripts/audit-sitemaps.mjs",
+    "prebuild": "node scripts/prepare-content-sitemaps.mjs"
   },
   "dependencies": {
     "@hacktoolkit/nextjs-htk": "^0.2.0",
     "classnames": "^2.5.1",
+    "gray-matter": "^4.0.3",
+    "marked": "^18.4.1",
     "next": "^15.5.14",
     "react": "^19.0.0",
     "react-dom": "^19.0.0"

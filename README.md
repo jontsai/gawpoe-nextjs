@@ -1,46 +1,14 @@
 # Gaw | Poe LLP
 
-The Gaw | Poe LLP website, built with Next.js, React, and TypeScript.
+Static Next.js website for [www.gawpoe.com](https://www.gawpoe.com/).
 
-**Website:** [www.gawpoe.com](https://www.gawpoe.com/)
+## Develop and verify
 
-## Features
-
-- Responsive pages for the firm, attorneys, practice areas, and news.
-- Shared header, footer, and article components for consistent updates.
-- Static HTML, locally hosted images and fonts, and a generated XML sitemap.
-- Automated build, content-integrity, and desktop/mobile browser checks.
-
-## Local development
-
-Requires Node.js 22 or newer.
+Node.js 22 or newer:
 
 ```sh
 npm ci
 npm run dev
-```
-
-To build and preview the static site:
-
-```sh
-npm run build
-npm run preview
-```
-
-## Project structure
-
-- `src/app/` — pages, layouts, and metadata.
-- `src/components/` — interactive components and site behavior.
-- `src/content/` — page content and reusable fragments.
-- `public/` — images, fonts, and other static assets.
-- `docs/` — committed static export used by GitHub Pages.
-- `tests/` — content and browser regression checks.
-
-Shared markup lives in `src/content/fragments/`, including the header, footer, and “About Gaw | Poe LLP” article blurb. Edit a shared fragment once to update every page that uses it.
-
-## Checks
-
-```sh
 npm run lint
 npm run build
 npm test
@@ -49,59 +17,110 @@ npx playwright install chromium
 npm run test:browser
 ```
 
-## Publishing
+`npm run build` exports to `out/` and copies the publication output to `docs/`.
+GitHub Pages publishes `docs/` from merged `master`. A branch build is not a
+production deployment. `npm run preview` serves the export locally.
 
-`npm run build` generates the static site in `out/` and copies it to `docs/`, the same export used by GitHub Pages. A static web server can serve `docs/` directly; no application server or separate preview build is required. Building a branch does not publish it to GitHub Pages.
+## Add or edit an article
 
-GitHub Actions runs verification on pull requests and pushes to `master`. The Pages workflow publishes the committed `docs/` export from `master`, using `www.gawpoe.com` as the custom domain. Rebuild the export when changing site content or code.
+Each article is one Markdown file in `src/content/articles/`. Its filename defines
+its permanent URL: `clear-eyes-case.md` becomes `/clear-eyes-case/`. Do not rename
+an existing file without adding a permanent redirect.
 
-## Editing page content
+```markdown
+---
+title: Oral arguments in the Clear Eyes case
+description: A brief search-engine description.
+layout: article
+date: "2026-12-14"
+image:
+  src: /images/clear-eyes.jpg
+  alt: Clear Eyes eye drops
+  width: 1000
+  height: 667
+imageLayout: compact
+thumbnail:
+  src: /images/clear-eyes-thumbnail.jpg
+  alt: Clear Eyes eye drops
+  width: 300
+  height: 200
+---
 
-Each URL now has its own source directory under `src/content/pages/`:
-
-```text
-src/content/pages/index.html                  # homepage body
-src/content/pages/page.json                   # homepage metadata
-src/content/pages/about/index.html            # /about/ body
-src/content/pages/about/page.json             # /about/ metadata
-src/content/pages/press/page/2/index.html      # /press/page/2/ body
-src/content/pages/press/page/2/page.json        # /press/page/2/ metadata
-src/content/fragments/*.html                  # shared header/footer/sidebar
-src/content/site.json                        # site-wide capture provenance/redirects
+The article's **content** goes here, with [links](https://example.com).
 ```
 
-Edit a page's **`index.html`** for its unique markup and **`page.json`** for its
-SEO title/description, stylesheet, body classes and fragment bindings. The `path` must match the directory (`/` at the root).
-HTML is plain HTML, not an escaped JSON string. Existing `<!--fragment:name-->`
-markers expand shared fragments at build time; keep them when editing a page.
-There is no aggregate page-content file to edit or regenerate.
+- `title`, `description`, `layout` and quoted ISO `date` are required. Unknown
+  fields, invalid dates, missing image alt text, and unknown authors/layouts fail
+  the build with the source filename.
+- Optional `seoTitle` preserves a different browser/search title. `pressTitle`
+  overrides the listing title; otherwise both derive from `title`.
+- Optional `dateLabel` and `archiveDateLabel` preserve editorial display wording.
+  `date` is the listing/publication date, not necessarily an event date in the
+  article body. Existing source discrepancies are preserved, not silently guessed.
+- `image` is the article hero; `thumbnail` falls back to it. `archiveImage` is an
+  optional archive-specific crop. Image objects accept `src`, `alt`, `width`,
+  `height`, `srcset` and `sizes`. Assets are local under `public/`.
+- `imageLayout: compact` keeps a hero within 640px width / 360px height.
+- `author` refers to `src/content/authors.json`; `excerpt` is the archive summary.
+- Optional `order` preserves existing editorial listing order, lowest first.
+  New articles without an order appear before ranked articles, newest first.
+  No other files need renumbering when adding an article. Optional `sidebarOrder`
+  overrides only sidebar placement (preserving an existing featured story).
+- Plain prose uses Markdown. Special media/credited figures may use readable
+  HTML; no MDX/JavaScript execution is needed to author an article.
 
-For a new page, create both files in the route directory, using a comparable
-existing page as a template. Review its metadata, article links and fragment bindings
-rather than blindly copying them. Add public sitemap entries to the appropriate `src/data/wp-sitemap.json`
-and `public/wp-sitemap-*.xml` inventories and relevant shared listing fragments.
-Update regression tests for intended content changes; retain existing URL and
-content-integrity checks. Nested routes work without adding a React route file.
+The loader derives the article route, Press listing, six-item sidebar, category
+and author archives, pagination, and new article sitemap entries from this one
+collection. Do not copy article cards into another page or fragment.
 
-Run the checks above, including the build, and commit the resulting `docs/`
-export together with the source change. `docs/` is generated publication output,
-not an authoring location. A merged PR is not proof that a host has deployed it.
+## One firm blurb, everywhere
 
-The former WordPress capture/refresh commands are **retired and fail before any
-writes or network requests**. The live site is now an output, not an import
-source. Do not run a recapture to add or edit content. Historical capture scripts
-remain only as migration reference and are guarded against accidental use.
+Edit **`src/content/fragments/about-firm.html`** once. The shared
+`src/content/templates/article.html` inserts it exactly once in every article.
+Never paste the blurb into an article body. Tests check both single insertion and
+that changing the fragment updates all articles.
 
-### Content validation without generated page metadata
+## Custom pages and presentation
 
-Do not store migration-era `sourceLinks`, `sourceFile`, `sourceTextHash` or
-`sourceTextLength` in page metadata. Export and dev-host checks derive their
-expected content from the current local HTML and shared fragments in memory.
-Editing a shared Press list no longer requires rewriting unrelated `page.json`
-files. Fixed route fixtures, focused article tests, asset checks and browser
-regressions still provide independent checks; these derived comparisons verify
-export freshness, not approval of the authored text.
+Custom pages use `src/content/pages/<route>/index.html`, with YAML frontmatter at
+the top and their readable HTML below. The directory defines the URL; the home
+page is `src/content/pages/index.html`.
 
-For a behavior-preserving refactor, run `node scripts/check-render-parity.mjs BASE_COMMIT`
-after building. This compares every page against a reviewed export, excluding only
-Next.js build IDs and JavaScript scaffolding; browser tests cover interaction.
+```html
+---
+title: About Gaw | Poe LLP
+description: Meet the firm.
+layout: about
+---
+
+<!-- page-specific markup; shared fragment markers are supported -->
+```
+
+Presentation belongs to `src/content/templates/` and shared fragments, not
+article metadata. The small `layouts.json` registry selects styles and body
+classes for named layouts. It contains no per-page fragment bindings or generated
+layout IDs. Header/footer navigation state derives from the current URL.
+
+The refactor deliberately retains the existing site's visual CSS and its class
+names inside presentation templates/custom-page HTML. This is a content-system
+refactor, not a visual redesign. Existing custom layouts retain their stylesheet;
+articles share one stylesheet, with shared header/footer rules in `chrome.css`.
+There are no `page.json` files and no stored text-hash/link-list contracts.
+
+## Release verification
+
+```sh
+node scripts/check-content-parity.mjs REVIEWED_BASE_COMMIT
+```
+
+This independently compares titles, descriptions, canonicals, primary text,
+images, embeds and links against a reviewed committed export. It reports the
+intentional derived-archive changes and two duplicate boilerplate removals
+separately. Browser tests cover responsive layout, navigation and media. Inspect
+production/dev screenshots as well; source-derived checks alone cannot approve
+editorial changes or visual fidelity.
+
+Legacy WordPress URLs, feeds, redirects and media paths remain supported. The
+historical sitemap inventory provides a compatibility floor; new article URLs
+are added automatically. Capture/import commands remain disabled: production is
+an output, never an authoring source.

@@ -6,6 +6,7 @@ import { load } from "cheerio";
 import { renderPageHtml } from "../src/lib/fragments.mjs";
 import { primaryContract } from "./content-contract.mjs";
 import { locations } from "./check-sitemap-parity.mjs";
+import { sitemapInventory } from "../src/lib/sitemap-inventory.mjs";
 const base = process.env.BASE_URL || "https://gawpoe.dev.upinthe.xyz";
 const readJson = async (p) => JSON.parse(await readFile(p, "utf8"));
 const fragmentRoot = "src/content/fragments";
@@ -106,8 +107,8 @@ const tasks = [
     kind: "sitemap",
     path: "/sitemap.xml",
     check: async () => {
-      const expected = (await readJson("src/data/wp-sitemap.json")).routes
-        .map((r) => r.sourceUrl)
+      const expected = sitemapInventory()
+        .routes.map((r) => r.sourceUrl)
         .sort();
       const r = await get("/sitemap.xml");
       assert.equal(r.status, 200);
@@ -160,7 +161,7 @@ const report = {
   checks: rows,
 };
 await writeFile(
-  "verification/dev-host-audit.json",
+  process.env.AUDIT_REPORT || "verification/dev-host-audit.json",
   JSON.stringify(report, null, 2) + "\n",
 );
 console.log(JSON.stringify({ ...report, checks: undefined }, null, 2));

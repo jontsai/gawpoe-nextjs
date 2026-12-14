@@ -1,4 +1,3 @@
-import type { FragmentBinding } from "./fragments.mjs";
 export interface PageSource {
   path: string;
   title: string;
@@ -7,9 +6,16 @@ export interface PageSource {
   cssPath: string;
   html: string;
   legacy?: boolean;
-  fragmentBindings?: Record<string, FragmentBinding | undefined>;
+  generatedFragments?: Record<string, string>;
+  layout: string;
+  headline: string;
+  content: string;
+  collection?: "author" | "category";
+  date?: string;
+  sourceFilePath: string;
 }
 export function readSiteContent(root?: string): {
   pages: PageSource[];
+  articles: PageSource[];
   redirects: { from: string; to: string; status: number }[];
 };

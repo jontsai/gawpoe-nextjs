@@ -1,3 +1,4 @@
+import { sitemapInventory } from "../src/lib/sitemap-inventory.mjs";
 import { readFileSync } from "node:fs";
 import assert from "node:assert/strict";
 import { load } from "cheerio";
@@ -6,9 +7,7 @@ export const locations = (xml) =>
     .toArray()
     .map((el) => load(el, { xml: true }).text());
 export function checkSitemapParity(root = "docs") {
-  const inventory = JSON.parse(
-    readFileSync("src/data/wp-sitemap.json", "utf8"),
-  );
+  const inventory = sitemapInventory();
   const expected = inventory.routes.map((route) => route.sourceUrl).sort();
   const actual = locations(readFileSync(`${root}/sitemap.xml`, "utf8")).sort();
   assert.equal(new Set(actual).size, actual.length, "Duplicate sitemap URLs");
