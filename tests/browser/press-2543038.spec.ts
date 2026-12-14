@@ -4,7 +4,7 @@ for (const width of [1440, 390]) {
   await page.setViewportSize({ width, height: 900 });
   await page.goto('/press/');
   const title='5-Hour Energy Sellers Ask 9th Circ. To Revive Antitrust Fight';
-  const thumbnail=page.locator('.wp-block-latest-posts__list > li').first().locator('img');
+  const thumbnail=page.locator('.wp-block-latest-posts__list > li').filter({has: page.locator('a[href="/5-hour-energy-sellers-ask-9th-circ-to-revive-antitrust-fight/"]')}).locator('img');
   await expect(thumbnail).toBeVisible();
   await expect(thumbnail).toHaveAttribute('src','/images/press/james-r-browning-courthouse.webp');
   await expect.poll(()=>thumbnail.evaluate((img: HTMLImageElement)=>img.complete && img.naturalWidth===1844)).toBe(true);

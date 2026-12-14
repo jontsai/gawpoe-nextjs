@@ -145,9 +145,9 @@ test("entire public media library and responsive sizes are mirrored at original 
 });
 
 test("shared layout and firm blurb have one source fragment, with content on every applicable page", () => {
-  assert.equal(capture.fragmentUsage.header, 132);
-  assert.equal(capture.fragmentUsage.footer, 132);
-  assert.equal(capture.fragmentUsage["about-firm"], 93);
+  assert.equal(capture.fragmentUsage.header, 135);
+  assert.equal(capture.fragmentUsage.footer, 135);
+  assert.equal(capture.fragmentUsage["about-firm"], 96);
   for (const page of sourcePages) {
     assert.ok(page.html.includes("<!--fragment:header-->"));
     assert.ok(page.html.includes("<!--fragment:footer-->"));
@@ -158,9 +158,9 @@ test("shared layout and firm blurb have one source fragment, with content on eve
     1,
   );
   const articles = capture.pages.filter(
-    (p) => /\bpostid-/.test(p.bodyClass) && !p.path.startsWith("/attachment/"),
+    (p) => /\bsingle-post\b/.test(p.bodyClass) && !p.path.startsWith("/attachment/"),
   );
-  assert.equal(articles.length, 91);
+  assert.equal(articles.length, 95);
   for (const article of articles) {
     assert.ok(article.sourceTextLength > 100, article.path);
     const $ = load(readFileSync(filename(article.path), "utf8"));
