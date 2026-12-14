@@ -71,16 +71,14 @@ src/content/site.json                        # site-wide capture provenance/redi
 ```
 
 Edit a page's **`index.html`** for its unique markup and **`page.json`** for its
-SEO title/description, stylesheet, body classes, fragment bindings and content
-integrity contract. The `path` must match the directory (`/` at the root).
+SEO title/description, stylesheet, body classes and fragment bindings. The `path` must match the directory (`/` at the root).
 HTML is plain HTML, not an escaped JSON string. Existing `<!--fragment:name-->`
 markers expand shared fragments at build time; keep them when editing a page.
 There is no aggregate page-content file to edit or regenerate.
 
 For a new page, create both files in the route directory, using a comparable
-existing page as a template. Review its metadata, source links, fragment bindings
-and independently verified content-contract fields rather than blindly copying
-them. Add public sitemap entries to the appropriate `src/data/wp-sitemap.json`
+existing page as a template. Review its metadata, article links and fragment bindings
+rather than blindly copying them. Add public sitemap entries to the appropriate `src/data/wp-sitemap.json`
 and `public/wp-sitemap-*.xml` inventories and relevant shared listing fragments.
 Update regression tests for intended content changes; retain existing URL and
 content-integrity checks. Nested routes work without adding a React route file.
@@ -93,3 +91,17 @@ The former WordPress capture/refresh commands are **retired and fail before any
 writes or network requests**. The live site is now an output, not an import
 source. Do not run a recapture to add or edit content. Historical capture scripts
 remain only as migration reference and are guarded against accidental use.
+
+### Content validation without generated page metadata
+
+Do not store migration-era `sourceLinks`, `sourceFile`, `sourceTextHash` or
+`sourceTextLength` in page metadata. Export and dev-host checks derive their
+expected content from the current local HTML and shared fragments in memory.
+Editing a shared Press list no longer requires rewriting unrelated `page.json`
+files. Fixed route fixtures, focused article tests, asset checks and browser
+regressions still provide independent checks; these derived comparisons verify
+export freshness, not approval of the authored text.
+
+For a behavior-preserving refactor, run `node scripts/check-render-parity.mjs BASE_COMMIT`
+after building. This compares every page against a reviewed export, excluding only
+Next.js build IDs and JavaScript scaffolding; browser tests cover interaction.

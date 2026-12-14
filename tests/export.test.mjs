@@ -16,10 +16,10 @@ const capture = readSiteContent();const fragments = Object.fromEntries(
     ]),
 );
 const sourcePages = capture.pages;
-capture.pages = capture.pages.map((page) => ({
-  ...page,
-  html: renderPageHtml(page, fragments),
-}));
+capture.pages = capture.pages.map((page) => {
+  const html = renderPageHtml(page, fragments);
+  return { ...page, html, ...primaryContract(load(html)) };
+});
 const original = JSON.parse(
   readFileSync("tests/fixtures/legacy-routes.json", "utf8"),
 );
@@ -41,7 +41,7 @@ test("every crawled live route, live sitemap route and original snapshot route e
     );
   }
 });
-test("complete original content and links survive, including templates without main", () => {
+test("export matches current source content and links, including shared fragments", () => {
   for (const page of capture.pages) {
     const $ = load(readFileSync(filename(page.path), "utf8"));
     assert.equal(

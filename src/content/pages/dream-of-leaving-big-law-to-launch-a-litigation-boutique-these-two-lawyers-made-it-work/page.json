@@ -4,30 +4,6 @@
   "description": "",
   "bodyClass": "post-template-default single single-post postid-399 single-format-standard wp-custom-logo wp-embed-responsive",
   "cssPath": "/site-css/53d98e2143a314fa.css",
-  "sourceLinks": [
-    "https://www.law.com/litigationdaily/litigationdaily/",
-    "https://www.law.com/law-firm-profile?id=216&name=Morrison-Foerster",
-    "https://www.law.com/law-firm-profile?id=499&name=O%27Melveny",
-    "/",
-    "https://www.law.com/therecorder/2018/06/06/daily-dicta-dream-of-leaving-big-law-to-launch-a-litigation-boutique-these-two-lawyers-made-it-work-403-16507/",
-    "/eb5-investors-v-cmb-export-oral-argument/",
-    "/eb5-investors-v-cmb-export-oral-argument/",
-    "/us-wholesale-v-innovation-ventures-oral-argument/",
-    "/us-wholesale-v-innovation-ventures-oral-argument/",
-    "/5-hour-energy-sellers-ask-9th-circ-to-revive-antitrust-fight/",
-    "/5-hour-energy-sellers-ask-9th-circ-to-revive-antitrust-fight/",
-    "/9th-circ-wont-rehear-eye-drop-antitrust-suit-despite-dissent/",
-    "/9th-circ-wont-rehear-eye-drop-antitrust-suit-despite-dissent/",
-    "/meta-hit-with-textbook-authors-ip-suit-over-ai-training/",
-    "/meta-hit-with-textbook-authors-ip-suit-over-ai-training/",
-    "/doe-v-fenix-international-oral-argument/",
-    "/doe-v-fenix-international-oral-argument/",
-    "/press/",
-    "mailto:contact@gawpoe.com",
-    "https://www.linkedin.com/company/gaw-poe-llp/",
-    "https://www.facebook.com/profile.php?id=61560638781599"
-  ],
-  "sourceFile": "65cdd83d39476572.html",
   "fragmentBindings": {
     "header": {
       "activeClasses": [],
@@ -71,7 +47,5 @@
       "currentAnchors": [],
       "layoutIds": []
     }
-  },
-  "sourceTextHash": "416aa5111f5b52c7d29e6abb38f6c7ac03aff9b3a3a9add9fe9c42e009a650d0",
-  "sourceTextLength": 1951
+  }
 }

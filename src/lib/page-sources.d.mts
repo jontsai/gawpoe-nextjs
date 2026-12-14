@@ -6,11 +6,7 @@ export interface PageSource {
   bodyClass: string;
   cssPath: string;
   html: string;
-  sourceLinks: string[];
-  sourceFile?: string;
   legacy?: boolean;
-  sourceTextHash: string;
-  sourceTextLength: number;
   fragmentBindings?: Record<string, FragmentBinding | undefined>;
 }
 export function readSiteContent(root?: string): {

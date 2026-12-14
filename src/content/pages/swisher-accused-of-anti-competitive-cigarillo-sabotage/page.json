@@ -4,26 +4,6 @@
   "description": "",
   "bodyClass": "post-template-default single single-post postid-1049 single-format-standard wp-custom-logo wp-embed-responsive",
   "cssPath": "/site-css/53d98e2143a314fa.css",
-  "sourceLinks": [
-    "https://www.law360.com/articles/587108/print?section=competition",
-    "/eb5-investors-v-cmb-export-oral-argument/",
-    "/eb5-investors-v-cmb-export-oral-argument/",
-    "/us-wholesale-v-innovation-ventures-oral-argument/",
-    "/us-wholesale-v-innovation-ventures-oral-argument/",
-    "/5-hour-energy-sellers-ask-9th-circ-to-revive-antitrust-fight/",
-    "/5-hour-energy-sellers-ask-9th-circ-to-revive-antitrust-fight/",
-    "/9th-circ-wont-rehear-eye-drop-antitrust-suit-despite-dissent/",
-    "/9th-circ-wont-rehear-eye-drop-antitrust-suit-despite-dissent/",
-    "/meta-hit-with-textbook-authors-ip-suit-over-ai-training/",
-    "/meta-hit-with-textbook-authors-ip-suit-over-ai-training/",
-    "/doe-v-fenix-international-oral-argument/",
-    "/doe-v-fenix-international-oral-argument/",
-    "/press/",
-    "mailto:contact@gawpoe.com",
-    "https://www.linkedin.com/company/gaw-poe-llp/",
-    "https://www.facebook.com/profile.php?id=61560638781599"
-  ],
-  "sourceFile": "1fe6aecd467d5c15.html",
   "fragmentBindings": {
     "header": {
       "activeClasses": [],
@@ -67,7 +47,5 @@
       "currentAnchors": [],
       "layoutIds": []
     }
-  },
-  "sourceTextHash": "40f138bfcbffcc90161fa7f47329fa6bdf22224a4e90930c3ee8159bd7a16097",
-  "sourceTextLength": 4659
+  }
 }

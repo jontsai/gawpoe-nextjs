@@ -4,26 +4,6 @@
   "description": "",
   "bodyClass": "post-template-default single single-post postid-1029 single-format-standard wp-custom-logo wp-embed-responsive",
   "cssPath": "/site-css/53d98e2143a314fa.css",
-  "sourceLinks": [
-    "https://www.prweb.com/releases/gaw_poe_llp_obtains_11_28_million_arbitration_award_against_3d_systems_corp_/prweb13043443.htm",
-    "/eb5-investors-v-cmb-export-oral-argument/",
-    "/eb5-investors-v-cmb-export-oral-argument/",
-    "/us-wholesale-v-innovation-ventures-oral-argument/",
-    "/us-wholesale-v-innovation-ventures-oral-argument/",
-    "/5-hour-energy-sellers-ask-9th-circ-to-revive-antitrust-fight/",
-    "/5-hour-energy-sellers-ask-9th-circ-to-revive-antitrust-fight/",
-    "/9th-circ-wont-rehear-eye-drop-antitrust-suit-despite-dissent/",
-    "/9th-circ-wont-rehear-eye-drop-antitrust-suit-despite-dissent/",
-    "/meta-hit-with-textbook-authors-ip-suit-over-ai-training/",
-    "/meta-hit-with-textbook-authors-ip-suit-over-ai-training/",
-    "/doe-v-fenix-international-oral-argument/",
-    "/doe-v-fenix-international-oral-argument/",
-    "/press/",
-    "mailto:contact@gawpoe.com",
-    "https://www.linkedin.com/company/gaw-poe-llp/",
-    "https://www.facebook.com/profile.php?id=61560638781599"
-  ],
-  "sourceFile": "a27721b2f1ba4fe6.html",
   "fragmentBindings": {
     "header": {
       "activeClasses": [],
@@ -67,7 +47,5 @@
       "currentAnchors": [],
       "layoutIds": []
     }
-  },
-  "sourceTextHash": "c55fbf0e888eb7a4e59f609a44745f30d3e179e300372973742447fe44a4ba81",
-  "sourceTextLength": 2530
+  }
 }

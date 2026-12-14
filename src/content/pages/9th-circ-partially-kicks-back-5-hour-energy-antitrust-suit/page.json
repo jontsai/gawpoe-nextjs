@@ -4,26 +4,6 @@
   "description": "",
   "bodyClass": "post-template-default single single-post postid-336 single-format-standard wp-custom-logo wp-embed-responsive",
   "cssPath": "/site-css/53d98e2143a314fa.css",
-  "sourceLinks": [
-    "https://www.law360.com/california/articles/1702127/9th-circ-partially-kicks-back-5-hour-energy-antitrust-suit",
-    "/eb5-investors-v-cmb-export-oral-argument/",
-    "/eb5-investors-v-cmb-export-oral-argument/",
-    "/us-wholesale-v-innovation-ventures-oral-argument/",
-    "/us-wholesale-v-innovation-ventures-oral-argument/",
-    "/5-hour-energy-sellers-ask-9th-circ-to-revive-antitrust-fight/",
-    "/5-hour-energy-sellers-ask-9th-circ-to-revive-antitrust-fight/",
-    "/9th-circ-wont-rehear-eye-drop-antitrust-suit-despite-dissent/",
-    "/9th-circ-wont-rehear-eye-drop-antitrust-suit-despite-dissent/",
-    "/meta-hit-with-textbook-authors-ip-suit-over-ai-training/",
-    "/meta-hit-with-textbook-authors-ip-suit-over-ai-training/",
-    "/doe-v-fenix-international-oral-argument/",
-    "/doe-v-fenix-international-oral-argument/",
-    "/press/",
-    "mailto:contact@gawpoe.com",
-    "https://www.linkedin.com/company/gaw-poe-llp/",
-    "https://www.facebook.com/profile.php?id=61560638781599"
-  ],
-  "sourceFile": "84df3f9bc7a7e5ef.html",
   "fragmentBindings": {
     "header": {
       "activeClasses": [],
@@ -67,7 +47,5 @@
       "currentAnchors": [],
       "layoutIds": []
     }
-  },
-  "sourceTextHash": "ab6dcae49c7a83807aa67096b1fad500e172794dd88271f3ce60f18fabed72fc",
-  "sourceTextLength": 1448
+  }
 }

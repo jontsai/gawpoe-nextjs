@@ -4,15 +4,6 @@
   "description": "—",
   "bodyClass": "archive paged author author-jgreenwalt author-1 wp-custom-logo wp-embed-responsive paged-7 author-paged-7",
   "cssPath": "/site-css/192376fb8bd63887.css",
-  "sourceLinks": [
-    "https://www.gawpoe.com/swisher-accused-of-anti-competitive-cigarillo-sabotage/",
-    "https://www.gawpoe.com/swisher-accused-of-anti-competitive-cigarillo-sabotage/",
-    "https://www.gawpoe.com/swisher-accused-of-anti-competitive-cigarillo-sabotage/",
-    "https://www.gawpoe.com/author/jgreenwalt/",
-    "https://www.gawpoe.com/category/uncategorized/",
-    "https://www.gawpoe.com/author/jgreenwalt/page/6/"
-  ],
-  "sourceFile": "af43e6f06e2fdcf5.html",
   "fragmentBindings": {
     "header": {
       "activeClasses": [],
@@ -45,7 +36,5 @@
         "5"
       ]
     }
-  },
-  "sourceTextHash": "3116a63024bb868e236f52d801e4adf0c6c3a9a74adcc3a52b1715beaab4d65f",
-  "sourceTextLength": 539
+  }
 }

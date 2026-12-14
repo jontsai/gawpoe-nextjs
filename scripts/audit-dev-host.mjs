@@ -1,13 +1,28 @@
 import { readSiteContent } from "../src/lib/page-sources.mjs";
-import { readFile, writeFile } from "node:fs/promises";
+import { readFile, writeFile, readdir } from "node:fs/promises";
 import { createHash } from "node:crypto";
 import assert from "node:assert/strict";
 import { load } from "cheerio";
+import { renderPageHtml } from "../src/lib/fragments.mjs";
 import { primaryContract } from "./content-contract.mjs";
 import { locations } from "./check-sitemap-parity.mjs";
 const base = process.env.BASE_URL || "https://gawpoe.dev.upinthe.xyz";
 const readJson = async (p) => JSON.parse(await readFile(p, "utf8"));
-const pages = readSiteContent().pages;
+const fragmentRoot = "src/content/fragments";
+const fragments = Object.fromEntries(
+  await Promise.all(
+    (await readdir(fragmentRoot))
+      .filter((f) => f.endsWith(".html"))
+      .map(async (f) => [
+        f.slice(0, -5),
+        await readFile(`${fragmentRoot}/${f}`, "utf8"),
+      ]),
+  ),
+);
+const pages = readSiteContent().pages.map((page) => ({
+  ...page,
+  ...primaryContract(load(renderPageHtml(page, fragments))),
+}));
 const assets = (await readJson("verification/media-audit.json")).assets;
 const redirects = await readJson("public/legacy-redirects.json");
 const feeds = (await readJson("public/feed-manifest.json")).feeds;

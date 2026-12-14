@@ -4,26 +4,6 @@
   "description": "Gaw | Poe LLP represents OnlyFans subscribers who allege they were automatically enrolled in recurring memberships in violation of California’s Automatic Renewal Law. The appeal concerns whether California courts have personal jurisdiction over OnlyFans, which is incorporated in the United Kingdom. The Ninth Circuit Court of Appeals heard oral argument on June 9, 2026.",
   "bodyClass": "post-template-default single single-post single-format-standard wp-custom-logo wp-embed-responsive",
   "cssPath": "/site-css/e0404e00ce5a0601.css",
-  "sourceLinks": [
-    "https://www.youtube.com/watch?v=V3P2ZxZwI9E",
-    "/eb5-investors-v-cmb-export-oral-argument/",
-    "/eb5-investors-v-cmb-export-oral-argument/",
-    "/us-wholesale-v-innovation-ventures-oral-argument/",
-    "/us-wholesale-v-innovation-ventures-oral-argument/",
-    "/5-hour-energy-sellers-ask-9th-circ-to-revive-antitrust-fight/",
-    "/5-hour-energy-sellers-ask-9th-circ-to-revive-antitrust-fight/",
-    "/9th-circ-wont-rehear-eye-drop-antitrust-suit-despite-dissent/",
-    "/9th-circ-wont-rehear-eye-drop-antitrust-suit-despite-dissent/",
-    "/meta-hit-with-textbook-authors-ip-suit-over-ai-training/",
-    "/meta-hit-with-textbook-authors-ip-suit-over-ai-training/",
-    "/doe-v-fenix-international-oral-argument/",
-    "/doe-v-fenix-international-oral-argument/",
-    "/press/",
-    "mailto:contact@gawpoe.com",
-    "https://www.linkedin.com/company/gaw-poe-llp/",
-    "https://www.facebook.com/profile.php?id=61560638781599"
-  ],
-  "sourceFile": "authored-oral-argument-update",
   "fragmentBindings": {
     "header": {
       "activeClasses": [],
@@ -67,7 +47,5 @@
       "currentAnchors": [],
       "layoutIds": []
     }
-  },
-  "sourceTextHash": "d440f6dbba5c5262e413797e6e887cb14c98999ed56788549fee8a4c85840960",
-  "sourceTextLength": 1531
+  }
 }

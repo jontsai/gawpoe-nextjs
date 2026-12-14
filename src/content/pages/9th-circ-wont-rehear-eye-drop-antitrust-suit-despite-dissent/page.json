@@ -4,26 +4,6 @@
   "description": "",
   "bodyClass": "post-template-default single single-post postid-1661 single-format-standard wp-custom-logo wp-embed-responsive",
   "cssPath": "/site-css/53d98e2143a314fa.css",
-  "sourceLinks": [
-    "https://www.law360.com/california/articles/2519361/9th-circ-won-t-rehear-eye-drop-antitrust-suit-despite-dissent",
-    "/eb5-investors-v-cmb-export-oral-argument/",
-    "/eb5-investors-v-cmb-export-oral-argument/",
-    "/us-wholesale-v-innovation-ventures-oral-argument/",
-    "/us-wholesale-v-innovation-ventures-oral-argument/",
-    "/5-hour-energy-sellers-ask-9th-circ-to-revive-antitrust-fight/",
-    "/5-hour-energy-sellers-ask-9th-circ-to-revive-antitrust-fight/",
-    "/9th-circ-wont-rehear-eye-drop-antitrust-suit-despite-dissent/",
-    "/9th-circ-wont-rehear-eye-drop-antitrust-suit-despite-dissent/",
-    "/meta-hit-with-textbook-authors-ip-suit-over-ai-training/",
-    "/meta-hit-with-textbook-authors-ip-suit-over-ai-training/",
-    "/doe-v-fenix-international-oral-argument/",
-    "/doe-v-fenix-international-oral-argument/",
-    "/press/",
-    "mailto:contact@gawpoe.com",
-    "https://www.linkedin.com/company/gaw-poe-llp/",
-    "https://www.facebook.com/profile.php?id=61560638781599"
-  ],
-  "sourceFile": "4af9d2b216d2ba94.html",
   "fragmentBindings": {
     "header": {
       "activeClasses": [],
@@ -67,7 +47,5 @@
       "currentAnchors": [],
       "layoutIds": []
     }
-  },
-  "sourceTextHash": "64fe08321d477359ce64f22309c3a72a22ab12167862e99571169645c43887cf",
-  "sourceTextLength": 1343
+  }
 }

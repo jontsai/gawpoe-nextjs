@@ -4,20 +4,6 @@
   "description": "Trial WorkTrial Work Trial Wor Trial Work",
   "bodyClass": "page-template-default page page-id-517 wp-custom-logo wp-embed-responsive",
   "cssPath": "/site-css/34454519e0a6255e.css",
-  "sourceLinks": [
-    "https://www.gawpoe.com/trial-work/",
-    "https://www.gawpoe.com/trial-work/",
-    "https://www.gawpoe.com/trial-work/",
-    "https://www.gawpoe.com/business-litigation/",
-    "https://www.gawpoe.com/business-litigation/",
-    "https://www.gawpoe.com/antitrust/",
-    "https://www.gawpoe.com/antitrust/",
-    "https://www.gawpoe.com/catastrophic-injury/",
-    "https://www.gawpoe.com/catastrophic-injury/",
-    "https://www.gawpoe.com/appeals/",
-    "https://www.gawpoe.com/appeals/"
-  ],
-  "sourceFile": "1f37e85b2b551c35.html",
   "fragmentBindings": {
     "header": {
       "activeClasses": [],
@@ -54,7 +40,5 @@
         "5"
       ]
     }
-  },
-  "sourceTextHash": "f2d89b3ced5ce4abdb3c16f5fdce744a287e6e6136529f933f94e37ffbe1ec72",
-  "sourceTextLength": 2087
+  }
 }

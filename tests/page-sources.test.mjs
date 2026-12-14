@@ -44,3 +44,10 @@ test("all retired import entry points fail before running their pipelines", () =
     assert.match(result.stderr, /capture\/refresh pipeline is retired/);
   }
 });
+
+test("page authoring metadata contains no derived migration contracts", () => {
+  for (const page of readSiteContent().pages) {
+    for (const key of ["sourceLinks", "sourceFile", "sourceTextHash", "sourceTextLength"])
+      assert.ok(!(key in page), `${page.path}: redundant ${key}`);
+  }
+});
