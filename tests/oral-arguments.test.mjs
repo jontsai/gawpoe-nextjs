@@ -19,3 +19,13 @@ test('three oral arguments have distinct articles, supplied dates, official embe
   assert.ok(readFileSync('public/wp-sitemap-posts-post-1.xml','utf8').includes(`/${slug}/`));
  }
 });
+test('new stories use distinct subject images consistently, not attorney portraits',()=>{
+ const images=['/wp-content/uploads/2025/03/Lady-Justice.jpeg','/wp-content/uploads/2024/10/5hourenergy.jpeg','/wp-content/uploads/2024/10/Onlyfans-logo-e1727922599973.jpg'];
+ const press=load(readFileSync('out/press/index.html'));
+ for(const [i,[slug]] of stories.entries()){
+  const $=load(readFileSync(`out/${slug}/index.html`));
+  assert.equal($('.wp-site-blocks > .wp-block-post-featured-image img').attr('src'),images[i]);
+  const thumb=press(`.wp-block-latest-posts__list > li`).filter((_,el)=>press(el).find(`a[href="/${slug}/"]`).length).find('img').attr('src');
+  assert.ok(thumb && !thumb.includes('Randy'));
+ }
+});
