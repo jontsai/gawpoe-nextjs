@@ -12,6 +12,10 @@ export interface PageSource {
   content: string;
   collection?: "author" | "category";
   date?: string;
+  updated?: string;
+  lastModified: string;
+  person?: string;
+  image?: { src: string; alt: string };
   sourceFilePath: string;
 }
 export function readSiteContent(root?: string): {

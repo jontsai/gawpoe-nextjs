@@ -1,3 +1,8 @@
+import {
+  readFirm,
+  structuredData,
+  serializeStructuredData,
+} from "@/lib/search-metadata.mjs";
 import head from "@/data/head-metadata.json";
 import Script from "next/script";
 import { SiteBehavior } from "./site-behavior";
@@ -10,6 +15,12 @@ export function FaithfulPage({
   const ids = (head.pageFeeds as Record<string, number[]>)[page.path] || [];
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: serializeStructuredData(structuredData(page, readFirm())),
+        }}
+      />
       {ids.map((id) => {
         const feed = head.feeds[id];
         return (

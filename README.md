@@ -124,3 +124,20 @@ Legacy WordPress URLs, feeds, redirects and media paths remain supported. The
 historical sitemap inventory provides a compatibility floor; new article URLs
 are added automatically. Capture/import commands remain disabled: production is
 an output, never an authoring source.
+
+## Search metadata and honest freshness
+
+`src/content/site.json` owns the firm identity used in JSON-LD and the shared
+footer. Keep it aligned with the visible Contact page when details change.
+Attorney biography frontmatter uses `person` for the person's displayed name.
+Person metadata deliberately omits unverified external identity links and claims.
+Article metadata uses existing titles, dates and images; legacy CMS uploader IDs
+are not treated as verified authors. No fabricated ratings or legal specialties
+are added. JSON-LD is rendered into static HTML with script-safe serialization.
+
+Optional quoted `updated: "YYYY-MM-DD"` frontmatter records a substantive page
+revision. The site's `updated` date records a substantive shared-content change
+(such as footer contact/navigation), not deployment or build time. It affects all
+pages; page/article dates can advance it. Press/archive/sidebar pages also track
+article revisions. Both sitemap families use these dates. Do not change dates
+merely to signal freshness, and do not represent these as attorney review dates.

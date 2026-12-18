@@ -5,5 +5,23 @@
       "to": "/christopher-wimmer/",
       "status": 301
     }
-  ]
+  ],
+  "updated": "2026-12-18",
+  "firm": {
+    "name": "Gaw | Poe LLP",
+    "url": "https://www.gawpoe.com",
+    "telephone": "+1-415-766-7451",
+    "email": "contact@gawpoe.com",
+    "address": {
+      "streetAddress": "1 Embarcadero Center, Suite 1200",
+      "addressLocality": "San Francisco",
+      "addressRegion": "CA",
+      "postalCode": "94111",
+      "addressCountry": "US"
+    },
+    "sameAs": [
+      "https://www.linkedin.com/company/gaw-poe-llp/",
+      "https://www.facebook.com/profile.php?id=61560638781599"
+    ]
+  }
 }
