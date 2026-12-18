@@ -16,5 +16,13 @@ for (const url of inventory.childSitemaps) {
       element.find("loc").text(route.sourceUrl);
       $("urlset").append(element);
     }
+  const dates = new Map(
+    inventory.routes.map((route) => [route.sourceUrl, route.lastModified]),
+  );
+  $("url").each((_, element) => {
+    const date = dates.get($(element).find("loc").text());
+    $(element).find("lastmod").remove();
+    if (date) $(element).append($("<lastmod></lastmod>").text(date));
+  });
   writeFileSync(file, $.xml());
 }
