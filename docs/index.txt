@@ -1,9 +1,9 @@
 1:"$Sreact.fragment"
-2:I[9766,[],""]
-3:I[8924,[],""]
-4:I[2619,["345","static/chunks/app/not-found-c771249487b3b6d5.js"],""]
-a:I[7150,[],""]
-5:Tb31f,<div class="wp-site-blocks"><header class="wp-block-template-part">
+2:I[6975,[],""]
+3:I[5043,[],""]
+4:I[3766,["345","static/chunks/app/not-found-cb8dc88d093a7fa5.js"],""]
+a:I[9189,[],""]
+5:Tb41e,<div class="wp-site-blocks"><header class="wp-block-template-part">
 <div class="wp-block-group alignwide has-global-padding is-layout-constrained wp-block-group-is-layout-constrained" style="padding-top:20px;padding-bottom:20px">
 <div class="wp-block-group alignwide is-content-justification-space-between is-layout-flex site-header-layout-0 wp-block-group-is-layout-flex">
 <div class="wp-block-group is-layout-flex site-header-layout-1 wp-block-group-is-layout-flex"><h2 class="wp-block-site-title"><a href="/" target="_self" rel="home" aria-current="page">Gaw Poe</a></h2></div>
@@ -31,7 +31,7 @@ a:I[7150,[],""]
 
 
 <main class="wp-block-group is-layout-flow wp-block-group-is-layout-flow">
-<div class="wp-block-group has-global-padding is-layout-constrained wp-block-group-is-layout-constrained"><h1 class="has-text-align-center wp-block-post-title">Home</h1></div>
+<div class="wp-block-group has-global-padding is-layout-constrained wp-block-group-is-layout-constrained"><h1 class="has-text-align-center wp-block-post-title">Litigation and Appeals</h1></div>
 
 
 <div class="entry-content wp-block-post-content has-global-padding is-layout-constrained wp-block-post-content-is-layout-constrained">
@@ -168,7 +168,7 @@ He is easy to communicate and love to answer any question , he guided us through
 
 
 
-<div class="wp-block-group is-vertical is-layout-flex site-footer-layout-4 wp-block-group-is-layout-flex"><nav style="font-style:normal;font-weight:400;" class="has-small-font-size  is-vertical wp-block-navigation has-small-font-size is-layout-flex site-footer-layout-5 wp-block-navigation-is-layout-flex" aria-label="Practice Areas"><ul style="font-style:normal;font-weight:400;" class="wp-block-navigation__container has-small-font-size  is-vertical wp-block-navigation has-small-font-size"><li class="has-small-font-size wp-block-navigation-item wp-block-navigation-link"><a class="wp-block-navigation-item__content" href="#"><span class="wp-block-navigation-item__label">Trial Work</span></a></li><li class="has-small-font-size wp-block-navigation-item wp-block-navigation-link"><a class="wp-block-navigation-item__content" href="/business-litigation/"><span class="wp-block-navigation-item__label">Business Litigation</span></a></li><li class="has-small-font-size wp-block-navigation-item wp-block-navigation-link"><a class="wp-block-navigation-item__content" href="/antitrust/"><span class="wp-block-navigation-item__label">Antitrust</span></a></li><li class="has-small-font-size wp-block-navigation-item wp-block-navigation-link"><a class="wp-block-navigation-item__content" href="/catastrophic-injury/"><span class="wp-block-navigation-item__label">Catastrophic Injury</span></a></li><li class="has-small-font-size wp-block-navigation-item wp-block-navigation-link"><a class="wp-block-navigation-item__content" href="/appeals/"><span class="wp-block-navigation-item__label">Appeals</span></a></li></ul></nav></div>
+<div class="wp-block-group is-vertical is-layout-flex site-footer-layout-4 wp-block-group-is-layout-flex"><nav style="font-style:normal;font-weight:400;" class="has-small-font-size  is-vertical wp-block-navigation has-small-font-size is-layout-flex site-footer-layout-5 wp-block-navigation-is-layout-flex" aria-label="Practice Areas"><ul style="font-style:normal;font-weight:400;" class="wp-block-navigation__container has-small-font-size  is-vertical wp-block-navigation has-small-font-size"><li class="has-small-font-size wp-block-navigation-item wp-block-navigation-link"><a class="wp-block-navigation-item__content" href="/trial-work/"><span class="wp-block-navigation-item__label">Trial Work</span></a></li><li class="has-small-font-size wp-block-navigation-item wp-block-navigation-link"><a class="wp-block-navigation-item__content" href="/business-litigation/"><span class="wp-block-navigation-item__label">Business Litigation</span></a></li><li class="has-small-font-size wp-block-navigation-item wp-block-navigation-link"><a class="wp-block-navigation-item__content" href="/antitrust/"><span class="wp-block-navigation-item__label">Antitrust</span></a></li><li class="has-small-font-size wp-block-navigation-item wp-block-navigation-link"><a class="wp-block-navigation-item__content" href="/catastrophic-injury/"><span class="wp-block-navigation-item__label">Catastrophic Injury</span></a></li><li class="has-small-font-size wp-block-navigation-item wp-block-navigation-link"><a class="wp-block-navigation-item__content" href="/appeals/"><span class="wp-block-navigation-item__label">Appeals</span></a></li></ul></nav></div>
 </div>
 
 
@@ -195,6 +195,7 @@ He is easy to communicate and love to answer any question , he guided us through
 
 <div class="wp-block-group is-vertical is-content-justification-stretch is-layout-flex site-footer-layout-12 wp-block-group-is-layout-flex">
 <h2 class="wp-block-heading has-medium-font-size has-body-font-family" style="font-style:normal;font-weight:600">Contact Us</h2>
+<address class="firm-contact has-small-font-size" style="font-style:normal"><a href="/contact-us/">1 Embarcadero Center, Suite 1200<br>San Francisco, CA 94111</a><br><a href="tel:+1-415-766-7451">+1-415-766-7451</a></address>
 
 
 
@@ -211,13 +212,13 @@ He is easy to communicate and love to answer any question , he guided us through
 </div>
 </div>
 </footer></div>
-0:{"P":null,"b":"H6wKkOVeagQu1LCyHhQY1","p":"","c":["",""],"i":false,"f":[[["",{"children":["__PAGE__",{}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[null,["$","html",null,{"lang":"en-US","children":[["$","head",null,{"children":[[["$","meta","robots",{"name":"robots","content":"max-image-preview:large"}],["$","meta","msapplication-TileImage",{"name":"msapplication-TileImage","content":"/wp-content/uploads/2024/07/logo-gaw-poe-llp.png"}]],[["$","link","icon/wp-content/uploads/2024/07/logo-gaw-poe-llp-150x112.png",{"rel":"icon","href":"/wp-content/uploads/2024/07/logo-gaw-poe-llp-150x112.png","sizes":"32x32"}],["$","link","icon/wp-content/uploads/2024/07/logo-gaw-poe-llp.png",{"rel":"icon","href":"/wp-content/uploads/2024/07/logo-gaw-poe-llp.png","sizes":"192x192"}],["$","link","apple-touch-icon/wp-content/uploads/2024/07/logo-gaw-poe-llp.png",{"rel":"apple-touch-icon","href":"/wp-content/uploads/2024/07/logo-gaw-poe-llp.png","sizes":"$undefined"}]]]}],["$","body",null,{"children":["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","main",null,{"style":{"fontFamily":"sans-serif","padding":40},"children":[["$","h1",null,{"children":"Page not found"}],["$","p",null,{"children":["$","$L4",null,{"href":"/","children":"Return to Gaw | Poe LLP"}]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]]}]]}],{"children":["__PAGE__",["$","$1","c",{"children":[[[["$","link","/feed/",{"rel":"alternate","type":"application/rss+xml","title":"Gaw Poe » Feed","href":"/feed/"}],["$","link","/comments/feed/",{"rel":"alternate","type":"application/rss+xml","title":"Gaw Poe » Comments Feed","href":"/comments/feed/"}]],["$","link",null,{"rel":"stylesheet","href":"/site-css/98865009012ebda6.css"}],["$","link",null,{"rel":"stylesheet","href":"/site-css/chrome.css"}],["$","div",null,{"className":"home page-template-default page page-id-4 wp-custom-logo wp-embed-responsive","dangerouslySetInnerHTML":{"__html":"$5"}}],"$L6","$L7"],null,"$L8"]}],{},null,false]},null,false],"$L9",false]],"m":"$undefined","G":["$a",[]],"s":false,"S":true}
-b:I[5707,["529","static/chunks/529-8f37038962bfa74f.js","48","static/chunks/app/%5B...slug%5D/page-3ed43aac982478da.js"],"SiteBehavior"]
-c:I[1402,["529","static/chunks/529-8f37038962bfa74f.js","48","static/chunks/app/%5B...slug%5D/page-3ed43aac982478da.js"],""]
-d:I[4431,[],"OutletBoundary"]
-f:I[5278,[],"AsyncMetadataOutlet"]
-11:I[4431,[],"ViewportBoundary"]
-13:I[4431,[],"MetadataBoundary"]
+0:{"P":null,"b":"0E4orFBuTBCzJV7PQAz2X","p":"","c":["",""],"i":false,"f":[[["",{"children":["__PAGE__",{}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[null,["$","html",null,{"lang":"en-US","children":[["$","head",null,{"children":[[["$","meta","robots",{"name":"robots","content":"max-image-preview:large"}],["$","meta","msapplication-TileImage",{"name":"msapplication-TileImage","content":"/wp-content/uploads/2024/07/logo-gaw-poe-llp.png"}]],[["$","link","icon/wp-content/uploads/2024/07/logo-gaw-poe-llp-150x112.png",{"rel":"icon","href":"/wp-content/uploads/2024/07/logo-gaw-poe-llp-150x112.png","sizes":"32x32"}],["$","link","icon/wp-content/uploads/2024/07/logo-gaw-poe-llp.png",{"rel":"icon","href":"/wp-content/uploads/2024/07/logo-gaw-poe-llp.png","sizes":"192x192"}],["$","link","apple-touch-icon/wp-content/uploads/2024/07/logo-gaw-poe-llp.png",{"rel":"apple-touch-icon","href":"/wp-content/uploads/2024/07/logo-gaw-poe-llp.png","sizes":"$undefined"}]]]}],["$","body",null,{"children":["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","main",null,{"style":{"fontFamily":"sans-serif","padding":40},"children":[["$","h1",null,{"children":"Page not found"}],["$","p",null,{"children":["$","$L4",null,{"href":"/","children":"Return to Gaw | Poe LLP"}]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]]}]]}],{"children":["__PAGE__",["$","$1","c",{"children":[[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"LegalService\",\"@id\":\"https://www.gawpoe.com/#firm\",\"name\":\"Gaw | Poe LLP\",\"url\":\"https://www.gawpoe.com/\",\"telephone\":\"+1-415-766-7451\",\"email\":\"contact@gawpoe.com\",\"address\":{\"@type\":\"PostalAddress\",\"streetAddress\":\"1 Embarcadero Center, Suite 1200\",\"addressLocality\":\"San Francisco\",\"addressRegion\":\"CA\",\"postalCode\":\"94111\",\"addressCountry\":\"US\"},\"sameAs\":[\"https://www.linkedin.com/company/gaw-poe-llp/\",\"https://www.facebook.com/profile.php?id=61560638781599\"]}]}"}}],[["$","link","/feed/",{"rel":"alternate","type":"application/rss+xml","title":"Gaw Poe » Feed","href":"/feed/"}],["$","link","/comments/feed/",{"rel":"alternate","type":"application/rss+xml","title":"Gaw Poe » Comments Feed","href":"/comments/feed/"}]],["$","link",null,{"rel":"stylesheet","href":"/site-css/98865009012ebda6.css"}],["$","link",null,{"rel":"stylesheet","href":"/site-css/chrome.css"}],["$","div",null,{"className":"home page-template-default page page-id-4 wp-custom-logo wp-embed-responsive","dangerouslySetInnerHTML":{"__html":"$5"}}],"$L6","$L7"],null,"$L8"]}],{},null,false]},null,false],"$L9",false]],"m":"$undefined","G":["$a",[]],"s":false,"S":true}
+b:I[5868,["993","static/chunks/993-99e5be0f5d7dbc06.js","974","static/chunks/app/page-0fc1b7769e81d240.js"],"SiteBehavior"]
+c:I[55,["993","static/chunks/993-99e5be0f5d7dbc06.js","974","static/chunks/app/page-0fc1b7769e81d240.js"],""]
+d:I[758,[],"OutletBoundary"]
+f:I[715,[],"AsyncMetadataOutlet"]
+11:I[758,[],"ViewportBoundary"]
+13:I[758,[],"MetadataBoundary"]
 14:"$Sreact.suspense"
 6:["$","$Lb",null,{"bodyClass":"home page-template-default page page-id-4 wp-custom-logo wp-embed-responsive"}]
 7:["$","$Lc",null,{"src":"/vendor/trustindex-loader.js","strategy":"afterInteractive"}]
@@ -225,5 +226,5 @@ f:I[5278,[],"AsyncMetadataOutlet"]
 9:["$","$1","h",{"children":[null,[["$","$L11",null,{"children":"$L12"}],null],["$","$L13",null,{"children":["$","div",null,{"hidden":true,"children":["$","$14",null,{"fallback":null,"children":"$L15"}]}]}]]}]
 12:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
 e:null
-10:{"metadata":[["$","title","0",{"children":"Gaw Poe"}],["$","meta","1",{"name":"description","content":"Gaw | Poe founders Mark Poe and Randolph Gaw are nationally recognized litigators who graduated from the same class at Stanford Law School.  Since starting their boutique firm in 2014, they have deliv"}],["$","link","2",{"rel":"canonical","href":"https://www.gawpoe.com/"}]],"error":null,"digest":"$undefined"}
+10:{"metadata":[["$","title","0",{"children":"Gaw | Poe LLP — Litigation and Appeals"}],["$","meta","1",{"name":"description","content":"Gaw | Poe LLP is a San Francisco litigation firm representing clients in business litigation, antitrust, catastrophic injury and appeals."}],["$","link","2",{"rel":"canonical","href":"https://www.gawpoe.com/"}]],"error":null,"digest":"$undefined"}
 15:"$10:metadata"

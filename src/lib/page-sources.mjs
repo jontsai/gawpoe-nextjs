@@ -8,7 +8,7 @@ import {
   archiveCards,
   escapeHtml,
 } from "./content-renderer.mjs";
-const common = ["title", "description", "layout", "legacy"];
+const common = ["title", "description", "layout", "legacy", "updated"];
 const articleKeys = [
   ...common,
   "seoTitle",
@@ -26,7 +26,7 @@ const articleKeys = [
   "order",
   "sidebarOrder",
 ];
-const pageKeys = [...common, "collection", "author", "page"];
+const pageKeys = [...common, "collection", "author", "page", "person"];
 function requireString(data, key, file) {
   if (
     typeof data[key] !== "string" ||
@@ -106,6 +106,8 @@ export function parseSource(
     )
       throw Error(`${file}: invalid order`);
   }
+  if (data.updated !== undefined) validateUpdated(data.updated, file);
+  if (data.person !== undefined) requireString(data, "person", file);
   if (data.author && !Object.hasOwn(authors, data.author))
     throw Error(`${file}: unknown author ${data.author}`);
   if (data.collection && !["author", "category"].includes(data.collection))
@@ -117,6 +119,15 @@ export function parseSource(
     throw Error(`${file}: invalid page`);
   if (!content.trim()) throw Error(`${file}: empty content`);
   return { data, content };
+}
+export function validateUpdated(value, file) {
+  if (
+    typeof value !== "string" ||
+    !/^\d{4}-\d{2}-\d{2}$/.test(value) ||
+    Number.isNaN(Date.parse(value)) ||
+    new Date(value).toISOString().slice(0, 10) !== value
+  )
+    throw Error(`${file}: invalid updated date (quote YYYY-MM-DD)`);
 }
 export function readSiteContent(root = process.cwd()) {
   const dir = path.join(root, "src/content");
@@ -233,6 +244,22 @@ export function readSiteContent(root = process.cwd()) {
     p.generatedFragments = { "latest-press": latestPress(articles, p.path) };
   }
   const site = JSON.parse(readFileSync(path.join(dir, "site.json"), "utf8"));
+  validateUpdated(site.updated, "site.json");
+  const latestArticleUpdate = articles
+    .flatMap((a) => [a.updated, a.date.slice(0, 10)].filter(Boolean))
+    .sort()
+    .at(-1);
+  for (const page of pages) {
+    // Shared contact/navigation updates affect every page. Never use build time.
+    const dates = [site.updated, page.updated, page.date?.slice(0, 10)];
+    if (
+      page.collection ||
+      page.path === "/press/" ||
+      page.html.includes("<!--fragment:latest-press-->")
+    )
+      dates.push(latestArticleUpdate);
+    page.lastModified = dates.filter(Boolean).sort().at(-1);
+  }
   return {
     ...site,
     pages: pages.sort((a, b) => a.path.localeCompare(b.path)),
